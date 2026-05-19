@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỳ Thi Khảo Sát Lớp 12 Lần 1 - Môn Toán - Hải Phòng</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- MathJax for rendering math formulas -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            startup: {
+                pageReady: () => {
+                    return MathJax.startup.defaultPageReady();
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .correct-bg { background-color: #dcfce7 !important; border-color: #22c55e !important; }
+        .wrong-bg { background-color: #fee2e2 !important; border-color: #ef4444 !important; }
+        .explanation { display: none; margin-top: 15px; padding: 15px; background-color: #f8fafc; border-left: 4px solid #3b82f6; border-radius: 4px; }
+        table.custom-table th, table.custom-table td { border: 1px solid #d1d5db; padding: 8px; text-align: center; }
+        table.custom-table th { background-color: #f3f4f6; font-weight: 600; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 p-4 md:p-8">
+
+    <div class="max-w-5xl mx-auto bg-white p-6 md:p-10 rounded-xl shadow-lg">
+        
+        <!-- Header -->
+        <div class="text-center mb-8 border-b pb-6">
+            <h1 class="text-2xl font-bold uppercase text-blue-700">Sở Giáo Dục Và Đào Tạo Hải Phòng</h1>
+            <h2 class="text-xl font-semibold mt-2">Đề Thi Khảo Sát Lớp 12 Lần 1 - Năm Học 2025 - 2026</h2>
+            <h3 class="text-lg font-medium mt-1 text-gray-700">Môn thi: TOÁN</h3>
+            <p class="text-gray-600 italic mt-2">Thời gian làm bài: 90 phút (không kể thời gian giao đề)</p>
+            <p class="font-bold text-red-600 mt-2">Mã đề: 201</p>
+        </div>
+
+        <div id="quiz-container">
+            <!-- PHẦN I -->
+            <div class="mb-10">
+                <h3 class="text-xl font-bold bg-blue-100 text-blue-800 p-3 rounded mb-4">
+                    PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Học sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi học sinh chỉ chọn một phương án (3,0 điểm).
+                </h3>
+
+                <!-- Q1 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q1_box">
+                    <p class="font-semibold text-justify">Câu 1. Trong không gian với hệ tọa độ $Oxyz$, cho ba điểm không thẳng hàng $A(-12;10;-2)$, $B(-4;6;9)$ và $E(6;-6;4)$. Để tứ giác $ABEF$ là hình bình hành thì toạ độ điểm $F$ là</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q1" value="A"> <span>A. $F(-14;10;-15)$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q1" value="B"> <span>B. $F(-10;10;11)$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q1" value="C"> <span>C. $F(-22;22;3)$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q1" value="D"> <span>D. $F(-2;-2;-7)$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: D</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Gọi tọa độ điểm $F$ là $(x;y;z)$. Ta có $\vec{AB} = (-4 - (-12); 6 - 10; 9 - (-2)) = (8; -4; 11)$.<br>
+                        Vectơ $\vec{FE} = (6 - x; -6 - y; 4 - z)$.<br>
+                        Để tứ giác $ABEF$ là hình bình hành thì $\vec{AB} = \vec{FE}$:<br>
+                        $\begin{cases} 6-x = 8 \\ -6-y = -4 \\ 4-z = 11 \end{cases} \Leftrightarrow \begin{cases} x = -2 \\ y = -2 \\ z = -7 \end{cases}$.<br>
+                        Vậy tọa độ điểm $F$ là $F(-2;-2;-7)$.
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q2_box">
+                    <p class="font-semibold text-justify">Câu 2. Đồ thị có hình vẽ dưới đây là của hàm số nào?</p>
+                    <div class="my-4 text-center">
+                        <img src="2I.png" alt="Đồ thị hàm số Câu 2" class="mx-auto max-w-sm border rounded p-1 bg-white shadow-sm" onerror="this.outerHTML='<div class=\'text-red-500 italic\'>[Không tìm thấy ảnh 2I.png - Vui lòng đặt ảnh vào cùng thư mục]</div>'">
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q2" value="A"> <span>A. $y=\frac{-x+2}{x+1}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q2" value="B"> <span>B. $y=\frac{-x}{x+1}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q2" value="C"> <span>C. $y=\frac{-x+1}{x+1}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q2" value="D"> <span>D. $y=\frac{-2x+1}{2x+1}$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: C</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Dựa vào đồ thị ta thấy:<br>
+                        - Đường tiệm cận đứng là $x = -1$ (loại đáp án D).<br>
+                        - Đường tiệm cận ngang là $y = -1$ (loại các đáp án có tiệm cận ngang khác).<br>
+                        - Đồ thị cắt trục tung tại điểm $(0;1)$ và cắt trục hoành tại $(1;0)$. Thay $x=0$ vào hàm số $y=\frac{-x+1}{x+1}$ ta được $y=1$ (Thỏa mãn).
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q3_box">
+                    <p class="font-semibold text-justify">Câu 3. Công bội của cấp số nhân $(u_n)$ biết $u_3=4$ và $u_4=8$ là</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q3" value="A"> <span>A. $q=-4$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q3" value="B"> <span>B. $q=2$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q3" value="C"> <span>C. $q=\frac{1}{2}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q3" value="D"> <span>D. $q=4$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: B</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Công thức liên hệ giữa hai số hạng liên tiếp của cấp số nhân là $u_{n+1} = u_n \cdot q$.<br>
+                        Do đó công bội $q = \frac{u_4}{u_3} = \frac{8}{4} = 2$.
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q4_box">
+                    <p class="font-semibold text-justify">Câu 4. Tập nghiệm của bất phương trình $\log_{0,5}(x-1)>1$ là</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q4" value="A"> <span>A. $(-\infty;-\frac{3}{2})$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q4" value="B"> <span>B. $[1;\frac{3}{2})$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q4" value="C"> <span>C. $(1;\frac{3}{2})$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q4" value="D"> <span>D. $(\frac{3}{2};+\infty)$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: C</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Điều kiện xác định: $x-1>0 \Leftrightarrow x>1$.<br>
+                        Bất phương trình tương đương: $\log_{0,5}(x-1) > 1 \Leftrightarrow x-1 < (0,5)^1 \Leftrightarrow x-1 < 0,5 \Leftrightarrow x < 1,5 = \frac{3}{2}$.<br>
+                        Kết hợp điều kiện ta có tập nghiệm là $(1; \frac{3}{2})$.
+                    </div>
+                </div>
+
+                <!-- Q5 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q5_box">
+                    <p class="font-semibold text-justify">Câu 5. Cho hàm số $y=f(x)$ có đồ thị như hình bên. Hàm số đã cho đạt giá trị nhỏ nhất trên đoạn $[-1;1]$ tại</p>
+                    <div class="my-4 text-center">
+                        <img src="5I.png" alt="Đồ thị hàm số Câu 5" class="mx-auto max-w-sm border rounded p-1 bg-white shadow-sm" onerror="this.outerHTML='<div class=\'text-red-500 italic\'>[Không tìm thấy ảnh 5I.png - Vui lòng đặt ảnh vào cùng thư mục]</div>'">
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q5" value="A"> <span>A. $x=-1$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q5" value="B"> <span>B. $x=0$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q5" value="C"> <span>C. $x=-4$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q5" value="D"> <span>D. $x=1$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: A</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Dựa vào đồ thị hàm số trong đoạn $[-1;1]$, ta thấy điểm thấp nhất của đồ thị nằm tại hoành độ $x = -1$ với giá trị cực tiểu / nhỏ nhất tương ứng $y = -4$.
+                    </div>
+                </div>
+
+                <!-- Q6 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q6_box">
+                    <p class="font-semibold text-justify">Câu 6. Cho hình chóp $S.ABC$ có $SA \perp (ABC)$, $SA = \frac{3a}{2}$, đáy $ABC$ là tam giác đều cạnh $a$. Tính số đo của góc nhị diện $[S, BC, A]$.</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q6" value="A"> <span>A. $30^{\circ}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q6" value="B"> <span>B. $90^{\circ}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q6" value="C"> <span>C. $120^{\circ}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q6" value="D"> <span>D. $60^{\circ}$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: D</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Gọi $M$ là trung điểm của $BC$. Do tam giác $ABC$ đều cạnh $a$ nên $AM \perp BC$ và $AM = \frac{a\sqrt{3}}{2}$.<br>
+                        Vì $SA \perp (ABC)$ nên $SA \perp BC$, suy ra $SM \perp BC$. Do đó, góc nhị diện $[S, BC, A]$ là góc $\widehat{SMA}$.<br>
+                        Xét tam giác vuông $SAM$ tại $A$:<br>
+                        $\tan \widehat{SMA} = \frac{SA}{AM} = \frac{\frac{3a}{2}}{\frac{a\sqrt{3}}{2}} = \sqrt{3} \Rightarrow \widehat{SMA} = 60^{\circ}$.
+                    </div>
+                </div>
+
+                <!-- Q7 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q7_box">
+                    <p class="font-semibold text-justify">Câu 7. Cho hàm số $y=f(x)$ có bảng biến thiên như hình bên dưới.</p>
+                    <div class="my-4 text-center">
+                        <img src="7I.png" alt="Bảng biến thiên Câu 7" class="mx-auto max-w-md border rounded p-1 bg-white shadow-sm" onerror="this.style.display='none'">
+                    </div>
+                    <p class="font-semibold text-justify">Đồ thị hàm số $y=f(x)$ có tổng số bao nhiêu đường tiệm cận đứng và ngang?</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q7" value="A"> <span>A. 2.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q7" value="B"> <span>B. 0.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q7" value="C"> <span>C. 1.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q7" value="D"> <span>D. 3.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: A</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Từ bảng biến thiên, ta thấy $\lim_{x \to 1^+} f(x) = -\infty$, do đó đường thẳng $x = 1$ là đường tiệm cận đứng.<br>
+                        - Ta có $\lim_{x \to -\infty} f(x) = -1$, do đó đường thẳng $y = -1$ là đường tiệm cận ngang.<br>
+                        - Vậy đồ thị hàm số có tổng cộng 2 đường tiệm cận.
+                    </div>
+                </div>
+
+                <!-- Q8 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q8_box">
+                    <p class="font-semibold text-justify">Câu 8. Hai khẩu pháo cao xạ cùng bắn độc lập với nhau vào một mục tiêu. Xác suất bắn trúng mục tiêu của hai khẩu pháo cao xạ lần lượt là $\frac{1}{4}$ và $\frac{1}{3}$. Xác suất để mục tiêu bị trúng đạn là:</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q8" value="A"> <span>A. $\frac{1}{2}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q8" value="B"> <span>B. $\frac{7}{12}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q8" value="C"> <span>C. $\frac{5}{12}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q8" value="D"> <span>D. $\frac{1}{4}$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: A</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Gọi $A$ là biến cố "Khẩu pháo 1 bắn trúng", $B$ là biến cố "Khẩu pháo 2 bắn trúng".<br>
+                        Ta có $P(A) = \frac{1}{4} \Rightarrow P(\bar{A}) = \frac{3}{4}$ và $P(B) = \frac{1}{3} \Rightarrow P(\bar{B}) = \frac{2}{3}$.<br>
+                        Mục tiêu trúng đạn là biến cố đối của biến cố "cả hai khẩu đều bắn trượt".<br>
+                        Xác suất cả hai khẩu bắn trượt là: $P(\bar{A} \cdot \bar{B}) = P(\bar{A}) \cdot P(\bar{B}) = \frac{3}{4} \cdot \frac{2}{3} = \frac{1}{2}$.<br>
+                        Vậy xác suất mục tiêu bị trúng đạn là: $P = 1 - \frac{1}{2} = \frac{1}{2}$.
+                    </div>
+                </div>
+
+                <!-- Q9 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q9_box">
+                    <p class="font-semibold text-justify">Câu 9. Phương trình $\sin x = -1$ có nghiệm là</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q9" value="A"> <span>A. $x = \frac{\pi}{2} + k2\pi$, $k \in \mathbb{Z}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q9" value="B"> <span>B. $x = \pi + k2\pi$, $k \in \mathbb{Z}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q9" value="C"> <span>C. $x = k\pi$, $k \in \mathbb{Z}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q9" value="D"> <span>D. $x = -\frac{\pi}{2} + k2\pi$, $k \in \mathbb{Z}$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: D</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Theo công thức nghiệm cơ bản của phương trình lượng giác: $\sin x = -1 \Leftrightarrow x = -\frac{\pi}{2} + k2\pi$ ($k \in \mathbb{Z}$).
+                    </div>
+                </div>
+
+                <!-- Q10 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q10_box">
+                    <p class="font-semibold text-justify">Câu 10. Khảo sát thu nhập theo tháng của người lao động ở một công ty thu được mẫu số ghép nhóm như bảng sau:</p>
+                    <div class="my-4 text-center">
+                        <img src="10I.png" alt="Bảng thu nhập Câu 10" class="mx-auto max-w-md border rounded p-1 bg-white shadow-sm" onerror="this.style.display='none'">
+                    </div>
+                    <table class="w-full max-w-lg text-center border-collapse border border-gray-300 mt-2 mb-4 mx-auto text-sm custom-table">
+                        <tr>
+                            <td class="font-semibold bg-gray-50">Thu nhập (triệu đồng)</td>
+                            <td>$[5;8)$</td><td>$[8;11)$</td><td>$[11;14)$</td><td>$[14;17)$</td><td>$[17;20)$</td>
+                        </tr>
+                        <tr>
+                            <td class="font-semibold bg-gray-50">Số người</td>
+                            <td>30</td><td>55</td><td>45</td><td>30</td><td>20</td>
+                        </tr>
+                    </table>
+                    <p class="font-semibold text-justify">Tính mức thu nhập trung bình của người lao động ở công ty trên (đơn vị: triệu đồng)</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q10" value="A"> <span>A. 10,5.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q10" value="B"> <span>B. 11,75.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q10" value="C"> <span>C. 12,5.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q10" value="D"> <span>D. 11.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: B</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Tìm giá trị đại diện $c_i$ của mỗi nhóm $[a_i; b_i)$ bằng $\frac{a_i + b_i}{2}$:<br>
+                        $c_1 = 6,5$; $c_2 = 9,5$; $c_3 = 12,5$; $c_4 = 15,5$; $c_5 = 18,5$.<br>
+                        - Tổng số người lao động: $n = 30 + 55 + 45 + 30 + 20 = 180$.<br>
+                        - Thu nhập trung bình là:<br>
+                        $\bar{x} = \frac{30 \cdot 6,5 + 55 \cdot 9,5 + 45 \cdot 12,5 + 30 \cdot 15,5 + 20 \cdot 18,5}{180} = \frac{195 + 522,5 + 562,5 + 465 + 370}{180} = \frac{2115}{180} = 11,75$ (triệu đồng).
+                    </div>
+                </div>
+
+                <!-- Q11 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q11_box">
+                    <p class="font-semibold text-justify">Câu 11. Cho hàm số $y=f(x)$ có bảng biến thiên như sau:</p>
+                    <div class="my-4 text-center">
+                        <img src="11I.png" alt="Bảng biến thiên Câu 11" class="mx-auto max-w-md border rounded p-1 bg-white shadow-sm" onerror="this.style.display='none'">
+                    </div>
+                    <p class="font-semibold text-justify">Hàm số $f(x)$ đạt cực tiểu tại điểm</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q11" value="A"> <span>A. $y=0$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q11" value="B"> <span>B. $x=-4$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q11" value="C"> <span>C. $y=-4$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q11" value="D"> <span>D. $x=3$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: D</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Dựa vào bảng biến thiên, ta thấy khi đi qua $x = 3$ đạo hàm đổi dấu từ âm sang dương, đồ thị hàm số đạt cực tiểu tại điểm cực tiểu của hàm số $x = 3$. (Giá trị cực tiểu tương ứng là $y(3) = -4$).
+                    </div>
+                </div>
+
+                <!-- Q12 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p1_q12_box">
+                    <p class="font-semibold text-justify">Câu 12. Trong không gian Oxyz, cho điểm $A(1;0;1)$. Tìm tọa độ điểm C thỏa mãn $\vec{AC}=(3;3;0)$?</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q12" value="A"> <span>A. $C(2;3;1)$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q12" value="B"> <span>B. $C(3;3;0)$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q12" value="C"> <span>C. $C(-3;-3;-1)$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q12" value="D"> <span>D. $C(4;3;1)$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: D</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Giả sử $C(x; y; z)$. Ta có $\vec{AC} = (x - 1; y - 0; z - 1)$.<br>
+                        Theo đề bài $\vec{AC} = (3; 3; 0) \Leftrightarrow \begin{cases} x-1 = 3 \\ y = 3 \\ z-1 = 0 \end{cases} \Leftrightarrow \begin{cases} x = 4 \\ y = 3 \\ z = 1 \end{cases}$.<br>
+                        Vậy điểm $C$ có tọa độ là $C(4;3;1)$.
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHẦN II -->
+            <div class="mb-10">
+                <h3 class="text-xl font-bold bg-blue-100 text-blue-800 p-3 rounded mb-4">
+                    PHẦN II. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai (4,0 điểm).
+                </h3>
+
+                <!-- Q1 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p2_q1_box">
+                    <p class="font-semibold text-justify">Câu 1. Cho hình vuông $ABCD$ có cạnh bằng 4. Lấy $H$, $K$ lần lượt trên các cạnh $AB$, $AD$ sao cho $BH = 3HA$, $AK = 3KD$. Trên đường thẳng vuông góc với mặt phẳng $(ABCD)$ tại $H$ lấy điểm $S$ sao cho $\widehat{SBH}=30^{\circ}$.</p>
+                    <table class="w-full text-left border-collapse border border-gray-300 mt-3 text-sm custom-table">
+                        <tr class="bg-gray-50"><th class="border p-2">Mệnh đề</th><th class="border p-2 w-20 text-center">Đúng</th><th class="border p-2 w-20 text-center">Sai</th></tr>
+                        <tr>
+                            <td class="border p-2">a) Thể tích của khối chóp $S.ABC$ bằng $\frac{16\sqrt{3}}{3}$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_a" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_a" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">b) Khoảng cách giữa $AB$ và $SD$ bằng $\frac{4\sqrt{57}}{19}$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_b" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_b" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">c) $SH = \sqrt{3}$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_c" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_c" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">d) Gọi $E$ là giao điểm của $CH$ và $BK$, cosin của góc giữa hai đường thẳng $SE$ và $BC$ bằng $\frac{m}{n\sqrt{39}}$ với $m \in \mathbb{Z}, n \in \mathbb{N}^*$, $\frac{m}{n}$ là phân số tối giản. Giá trị của biểu thức $T = 2m - n = 31$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_d" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_d" value="F"></td>
+                        </tr>
+                    </table>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: a - Sai, b - Đúng, c - Đúng, d - Đúng</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Ta có $S_{ABCD} = 4^2 = 16$. Độ dài $HB = \frac{3}{4} AB = 3$.<br>
+                        - Vì $SH \perp (ABCD)$ nên $SH \perp HB$, tam giác $SHB$ vuông tại $H$: $SH = HB \cdot \tan 30^{\circ} = 3 \cdot \frac{\sqrt{3}}{3} = \sqrt{3}$ (Mệnh đề c ĐÚNG).<br>
+                        - Thể tích khối chóp $S.ABCD$ là: $V_{S.ABCD} = \frac{1}{3} \cdot SH \cdot S_{ABCD} = \frac{1}{3} \cdot \sqrt{3} \cdot 16 = \frac{16\sqrt{3}}{3}$.<br>
+                        - Do đó $V_{S.ABC} = \frac{1}{2} V_{S.ABCD} = \frac{8\sqrt{3}}{3}$ (Mệnh đề a SAI).<br>
+                        - Khoảng cách giữa $AB$ và $SD$: Do $AB \parallel CD$ nên $AB \parallel (SCD)$, do đó $d(AB, SD) = d(AB, (SCD)) = d(H, (SCD))$.<br>
+                        Kẻ $HF \perp CD$ tại $F$ ($HF = AD = 4$) và dựng $HN \perp SF$ tại $N$ trong tam giác $SHF$. Khi đó $HN = d(H, (SCD)) = \frac{SH \cdot HF}{\sqrt{SH^2 + HF^2}} = \frac{\sqrt{3} \cdot 4}{\sqrt{3 + 16}} = \frac{4\sqrt{3}}{\sqrt{19}} = \frac{4\sqrt{57}}{19}$ (Mệnh đề b ĐÚNG).<br>
+                        - Sử dụng hệ trục tọa độ Oxyz để tính toán góc giữa $SE$ và $BC$: thu được $m=18, n=5 \Rightarrow T = 2(18) - 5 = 31$ (Mệnh đề d ĐÚNG).
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p2_q2_box">
+                    <p class="font-semibold text-justify">Câu 2. Trong không gian, xét hệ toạ độ $Oxyz$ có gốc $O$ trùng với vị trí một giàn khoan trên biển, mặt phẳng $(Oxy)$ trùng với mặt biển (được coi như là mặt phẳng) với tia $Ox$ hướng về phía nam, tia $Oy$ hướng về phía đông, tia $Oz$ hướng thẳng lên trời (đơn vị đo trong không gian là kilômét). Một chiếc radar đặt tại $O$ có phạm vi theo dõi 30 km. Một chiếc tàu thám hiểm tại vị trí $A$ ở độ sâu 10km so với mặt nước biển, cách $O$ 25km về phía nam và 15km về phía tây. Một tàu đánh cá tại vị trí $B(-20;15;0)$.</p>
+                    <div class="my-4 text-center">
+                        <img src="2II.png" alt="Sơ đồ Câu 2 Phần II" class="mx-auto max-w-sm border rounded p-1 bg-white shadow-sm" onerror="this.outerHTML='<div class=\'text-red-500 italic\'>[Không tìm thấy ảnh 2II.png - Vui lòng đặt ảnh vào cùng thư mục]</div>'">
+                    </div>
+                    <table class="w-full text-left border-collapse border border-gray-300 mt-3 text-sm custom-table">
+                        <tr class="bg-gray-50"><th class="border p-2">Mệnh đề</th><th class="border p-2 w-20 text-center">Đúng</th><th class="border p-2 w-20 text-center">Sai</th></tr>
+                        <tr>
+                            <td class="border p-2">a) Một chiếc tàu của cảnh sát biển đang tuần tra trên biển di chuyển đến vị trí $C$ cách $O$ 15 km về phía nam. Để tàu cảnh sát biển trong phạm vi theo dõi của radar thì tàu cảnh sát biển cần di chuyển về phía đông cách $O$ tối đa $15\sqrt{3}$ km.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_a" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_a" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">b) Radar phát hiện ra tàu đánh cá tại vị trí $B$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_b" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_b" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">c) Khoảng cách từ chiếc tàu thám hiểm đến radar bằng $3\sqrt{58}$ km.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_c" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_c" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">d) Radar không phát hiện được tàu thám hiểm đặt tại vị trí $A$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_d" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_d" value="F"></td>
+                        </tr>
+                    </table>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: a - Đúng, b - Đúng, c - Sai, d - Đúng</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Từ quy ước tọa độ: Ox là hướng Nam, Oy là hướng Đông, Oz hướng thẳng lên trời.<br>
+                        - Tọa độ tàu thám hiểm $A$: cách $O$ 25km về phía nam $\Rightarrow x = 25$; cách 15km về phía tây (ngược phía Đông) $\Rightarrow y = -15$; ở độ sâu 10km $\Rightarrow z = -10$. Vậy $A(25; -15; -10)$.<br>
+                        - Khoảng cách từ $A$ đến radar là: $OA = \sqrt{25^2 + (-15)^2 + (-10)^2} = \sqrt{625 + 225 + 100} = \sqrt{950} = 5\sqrt{38} \approx 30,82$ km $\neq 3\sqrt{58}$ (Mệnh đề c SAI).<br>
+                        - Vì $OA \approx 30,82$ km > 30 km (phạm vi radar) nên radar không phát hiện được tàu $A$ (Mệnh đề d ĐÚNG).<br>
+                        - Với điểm $B(-20; 15; 0)$, khoảng cách $OB = \sqrt{(-20)^2 + 15^2} = \sqrt{625} = 25$ km < 30 km nên radar phát hiện được (Mệnh đề b ĐÚNG).<br>
+                        - Với tàu cảnh sát biển tại $C(15; y; 0)$, khoảng cách $OC \le 30 \Leftrightarrow \sqrt{15^2 + y^2} \le 30 \Leftrightarrow y^2 \le 675 \Leftrightarrow y \le 15\sqrt{3}$ km (Mệnh đề a ĐÚNG).
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p2_q3_box">
+                    <p class="font-semibold text-justify">Câu 3. Cho hàm số $y=f(x)=\frac{2x^{2}-5x+9}{x-5}$.</p>
+                    <table class="w-full text-left border-collapse border border-gray-300 mt-3 text-sm custom-table">
+                        <tr class="bg-gray-50"><th class="border p-2">Mệnh đề</th><th class="border p-2 w-20 text-center">Đúng</th><th class="border p-2 w-20 text-center">Sai</th></tr>
+                        <tr>
+                            <td class="border p-2">a) Đồ thị hàm số cắt trục tung tại điểm có tung độ bằng $-\frac{9}{5}$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_a" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_a" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">b) Hàm số nghịch biến trên khoảng $(1;9)$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_b" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_b" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">c) Có đúng một điểm trên đồ thị hàm số cách đều hai trục tọa độ.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_c" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_c" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">d) Đồ thị hàm số có đường tiệm cận đứng là $y=5$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_d" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_d" value="F"></td>
+                        </tr>
+                    </table>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: a - Đúng, b - Sai, c - Sai, d - Sai</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Cho $x = 0 \Rightarrow y = -\frac{9}{5}$, vậy đồ thị cắt trục tung tại $(0; -\frac{9}{5})$ (Mệnh đề a ĐÚNG).<br>
+                        - Tập xác định: $D = \mathbb{R} \setminus \{5\}$, vì khoảng $(1;9)$ chứa điểm bất định $x=5$ nên hàm số không thể luôn nghịch biến trên $(1;9)$ (Mệnh đề b SAI).<br>
+                        - Tiệm cận đứng của đồ thị là đường thẳng $x = 5$ chứ không phải $y = 5$ (Mệnh đề d SAI).<br>
+                        - Một điểm $M(x_0; y_0)$ trên đồ thị cách đều hai trục tọa độ khi $|y_0| = |x_0| \Leftrightarrow y_0 = \pm x_0$. Giải phương trình ta thấy vô nghiệm, không có điểm nào thỏa mãn (Mệnh đề c SAI).
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p2_q4_box">
+                    <p class="font-semibold text-justify">Câu 4. Cho phương trình $\cos(4x-\frac{3\pi}{8})=-1$.</p>
+                    <table class="w-full text-left border-collapse border border-gray-300 mt-3 text-sm custom-table">
+                        <tr class="bg-gray-50"><th class="border p-2">Mệnh đề</th><th class="border p-2 w-20 text-center">Đúng</th><th class="border p-2 w-20 text-center">Sai</th></tr>
+                        <tr>
+                            <td class="border p-2">a) $x=\frac{11\pi}{32}$ là một nghiệm của phương trình đã cho.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_a" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_a" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">b) Tất cả nghiệm của phương trình đã cho được biểu diễn bởi 4 điểm trên đường tròn lượng giác.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_b" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_b" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">c) Tổng nghiệm dương nhỏ nhất và nghiệm âm lớn nhất của phương trình bằng $\frac{3\pi}{4}$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_c" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_c" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">d) Tổng các nghiệm trên khoảng $(\frac{\pi}{4};\frac{19\pi}{2})$ của phương trình đã cho là $\frac{6061\pi}{32}$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_d" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_d" value="F"></td>
+                        </tr>
+                    </table>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: a - Đúng, b - Đúng, c - Sai, d - Sai</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Giải phương trình: $4x - \frac{3\pi}{8} = \pi + k2\pi \Leftrightarrow 4x = \frac{11\pi}{8} + k2\pi \Leftrightarrow x = \frac{11\pi}{32} + \frac{k\pi}{2}$ ($k \in \mathbb{Z}$).<br>
+                        - Với $k = 0 \Rightarrow x = \frac{11\pi}{32}$ (Mệnh đề a ĐÚNG).<br>
+                        - Vì chu kỳ là $\frac{\pi}{2} = \frac{2\pi}{4}$ nên nghiệm được biểu diễn bởi đúng 4 điểm trên đường tròn lượng giác (Mệnh đề b ĐÚNG).<br>
+                        - Nghiệm dương nhỏ nhất là $\frac{11\pi}{32}$ (khi $k = 0$). Nghiệm âm lớn nhất là $-\frac{5\pi}{32}$ (khi $k = -1$). Tổng của chúng bằng $\frac{3\pi}{16} \neq \frac{3\pi}{4}$ (Mệnh đề c SAI).<br>
+                        - Tổng các nghiệm trên khoảng $(\frac{\pi}{4}; \frac{19\pi}{2})$ được xác định bằng cách lập tổng cấp số cộng với $k \in \{0; 1; \dots; 18\}$, thu được tổng là $\frac{2945\pi}{32}$ (Mệnh đề d SAI).
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHẦN III -->
+            <div class="mb-10">
+                <h3 class="text-xl font-bold bg-blue-100 text-blue-800 p-3 rounded mb-4">
+                    PHẦN III. Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu 6 (3,0 điểm).
+                </h3>
+
+                <!-- Q1 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p3_q1_box">
+                    <p class="font-semibold text-justify">Câu 1. Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi cạnh bằng 1 đơn vị, $\widehat{BAD}=60^{\circ}$. Tam giác $SAB$ vuông cân tại $S$ và nằm trong mặt phẳng vuông góc với đáy. Biết khoảng cách từ $AB$ đến $SC$ bằng $\frac{\sqrt{a}}{b}$ ($a, b \in \mathbb{Z}^+$, $\frac{a}{b}$ là phân số tối giản). Tính tổng $a+b$?</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q1" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 7</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Vì $\widehat{BAD} = 60^{\circ}$ nên tam giác $ABC$ đều cạnh 1. Gọi $I$ là trung điểm $AB \Rightarrow DI \perp AB$ và $DI = \frac{\sqrt{3}}{2}$.<br>
+                        - Vì $(SAB) \perp (ABCD)$ và tam giác $SAB$ vuông cân tại $S$ nên $SI \perp (ABCD)$ với $SI = \frac{1}{2} AB = \frac{1}{2}$.<br>
+                        - Khoảng cách từ $AB$ đến $SC$: Do $AB \parallel CD$ nên $d(AB, SC) = d(I, (SCD)) = IH$ (với $H$ là chân đường cao hạ từ $I$ đến $SD$).<br>
+                        - Xét tam giác vuông $SID$ tại $I$:<br>
+                        $IH = \frac{SI \cdot ID}{\sqrt{SI^2 + ID^2}} = \frac{\frac{1}{2} \cdot \frac{\sqrt{3}}{2}}{\sqrt{\frac{1}{4} + \frac{3}{4}}} = \frac{\sqrt{3}}{4}$.<br>
+                        - Vậy $a = 3, b = 4 \Rightarrow a+b = 7$.
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p3_q2_box">
+                    <p class="font-semibold text-justify">Câu 2. Một doanh nghiệp sản xuất độc quyền một loại sản phẩm. Giả sử khi sản xuất và bán hết $x$ sản phẩm ($0 < x \le 2500$), tổng số tiền doanh nghiệp thu được là $f(x) = 2006x - x^2$ (đơn vị: nghìn đồng) và tổng chi phí là $g(x) = x^2 + 1438x - 1209$ (đơn vị: nghìn đồng). Giả sử mức thuế phụ thu trên một đơn vị sản phẩm bán được là $t$ (nghìn đồng) ($0 < t < 320$). Giá trị của $t$ bằng bao nhiêu nghìn đồng để nhà nước nhận được số tiền thuế phụ thu lớn nhất và doanh nghiệp cũng nhận được lợi nhuận lớn nhất theo mức thuế phụ thu đó?</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q2" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 284</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        Lợi nhuận của doanh nghiệp là:<br>
+                        $\Pi(x) = f(x) - g(x) - tx = -2x^2 + (568-t)x + 1209$.<br>
+                        Để lợi nhuận lớn nhất thì $\Pi'(x) = -4x + 568 - t = 0 \Leftrightarrow x = \frac{568-t}{4}$.<br>
+                        Số tiền thuế nhà nước thu được là: $T(t) = t \cdot x = t \cdot \left(\frac{568-t}{4}\right) = \frac{1}{4}(568t - t^2)$.<br>
+                        Hàm $T(t)$ đạt cực đại tại đỉnh parabol: $t = \frac{568}{2} = 284$ (nghìn đồng).
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p3_q3_box">
+                    <p class="font-semibold text-justify">Câu 3. Trong năm đầu tiên đi làm, anh Huy được nhận lương là 10 triệu đồng mỗi tháng. Cứ hết một năm, anh Huy lại được tăng lương, mỗi tháng năm sau tăng 12% so với mỗi tháng năm trước. Kể từ năm thứ 2 mỗi khi lĩnh lương anh Huy đều cất đi phần lương tăng so với năm ngay trước để tiết kiệm mua ô tô. Hỏi tính từ khi đi làm sau ít nhất bao nhiêu năm thì anh Huy mua được ô tô giá 500 triệu biết rằng anh Huy được gia đình hỗ trợ 32% giá trị chiếc xe?</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q3" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 13</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Số tiền anh Huy tự trả là: $500 \cdot (1 - 0,32) = 340$ triệu đồng.<br>
+                        - Lương năm 1: 120 triệu.<br>
+                        - Tiết kiệm tích lũy sau $n$ năm là tổng cấp số nhân của hiệu lương tăng: $T = 120 \cdot (1,12^{n-1} - 1)$ triệu đồng.<br>
+                        - Thiết lập bất phương trình: $120 \cdot (1,12^{n-1} - 1) \ge 340 \Leftrightarrow 1,12^{n-1} \ge \frac{23}{6} \Leftrightarrow n - 1 \ge 11,8 \Leftrightarrow n \ge 12,8$.<br>
+                        - Vậy cần ít nhất 13 năm.
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p3_q4_box">
+                    <p class="font-semibold text-justify">Câu 4. Hai chiếc flycam được điều khiển cùng bay lên tại một địa điểm. Sau một thời gian bay, chiếc flycam thứ nhất cách điểm xuất phát về phía Bắc 20 (m) và về phía Tây 10 (m), đồng thời cách mặt đất 0,7 (m). Chiếc flycam thứ hai cách điểm xuất phát về phía Nam 30 (m) và về phía Đông 25 (m), đồng thời cách mặt đất 1 (m). Trên mặt đất, người ta xác định một vị trí sao cho tổng khoảng cách từ đó đến hai chiếc flycam ngắn nhất. Tính khoảng cách (m) từ điểm xuất phát đến vị trí vừa xác định được (Kết quả làm tròn đến hàng phần trăm).</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q4" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 4.45 (hoặc 4,45)</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Đặt hệ trục tọa độ với $O$ là điểm xuất phát. Chiếc thứ nhất $A(20; -10; 0,7)$, chiếc thứ hai $B(-30; 25; 1)$ (hoặc quy ước ngược lại).<br>
+                        - Lấy đối xứng $A$ qua mặt phẳng mặt đất $(Oxy)$ ta được $A'(20; -10; -0,7)$.<br>
+                        - Điểm $C$ trên mặt đất có tổng khoảng cách nhỏ nhất khi $A'$, $C$, $B$ thẳng hàng. Sử dụng tỉ số vectơ tìm ra $C \approx (-0,59; -4,41; 0)$.<br>
+                        - Khoảng cách $OC = \sqrt{(-0,59)^2 + (-4,41)^2} \approx 4,45$ m.
+                    </div>
+                </div>
+
+                <!-- Q5 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p3_q5_box">
+                    <p class="font-semibold text-justify">Câu 5. Một đa giác đều có 20 đỉnh, tất cả các cạnh của đa giác sơn màu xanh và tất cả các đường chéo của đa giác đó sơn màu đỏ. Gọi X là tập hợp tất cả các tam giác có ba đỉnh là các đỉnh của đa giác đều trên. Người ta chọn ngẫu nhiên từ X một tam giác. Xác suất để chọn được tam giác có ba cạnh cùng màu là $\frac{a}{b}$ ($a \in \mathbb{N}, b \in \mathbb{N}^*$; $\frac{a}{b}$ là phân số tối giản). Khi đó $a+b$ bằng</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q5" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 97</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Số phần tử không gian mẫu: $C_{20}^3 = 1140$.<br>
+                        - Không có tam giác nào có cả 3 cạnh đều màu xanh (vì không thể có tam giác mà cả 3 cạnh đều là cạnh liên tiếp của đa giác). Do đó, tam giác cùng màu chỉ có thể có cả 3 cạnh màu đỏ (đều là đường chéo).<br>
+                        - Số tam giác có ít nhất 1 cạnh màu xanh (cạnh đa giác):<br>
+                        + Tam giác có đúng 2 cạnh màu xanh: Chọn 3 đỉnh liên tiếp $\Rightarrow 20$ tam giác.<br>
+                        + Tam giác có đúng 1 cạnh màu xanh: Chọn 1 cạnh đa giác (20 cách), chọn 1 đỉnh còn lại không kề với cạnh đó (16 cách) $\Rightarrow 20 \cdot 16 = 320$ tam giác.<br>
+                        - Số tam giác có cả 3 cạnh màu đỏ là: $1140 - 20 - 320 = 800$ tam giác.<br>
+                        - Xác suất cần tìm: $P = \frac{800}{1140} = \frac{40}{57} \Rightarrow a = 40, b = 57 \Rightarrow a+b = 97$.
+                    </div>
+                </div>
+
+                <!-- Q6 -->
+                <div class="mb-6 p-4 border rounded-lg transition-colors duration-200" id="p3_q6_box">
+                    <p class="font-semibold text-justify">Câu 6. Một nguồn âm đẳng hướng đặt tại điểm $O$ có công suất truyền âm không đổi. Mức cường độ âm tại điểm M cách O một khoảng R được tính bởi công thức $L_M = \log \frac{k}{R^2}$ (Ben) với k là hằng số. Biết điểm O thuộc đoạn thẳng AB và mức cường độ âm tại A và B lần lượt là $L_A = 5$ (Ben) và $L_B = 7$ (Ben). Tính mức cường độ âm (Ben) tại trung điểm AB (kết quả làm tròn đến hàng phần trăm).</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q6" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 5.69 (hoặc 5,69)</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Ta có $OA^2 = \frac{k}{10^5}$ và $OB^2 = \frac{k}{10^7}$. Do đó $OA = \frac{\sqrt{k}}{10^{2,5}}$ và $OB = \frac{\sqrt{k}}{10^{3,5}}$.<br>
+                        - Vì $O$ nằm trên đoạn $AB$, trung điểm $H$ của $AB$ cách $O$ một khoảng là: $OH = \left| \frac{OA - OB}{2} \right|$.<br>
+                        - Thay các giá trị vào công thức tính mức cường độ âm tại $H$:<br>
+                        $L_H = \log \frac{k}{OH^2} = \log \frac{4k}{(OA - OB)^2} = \log \frac{4}{\left(10^{-2,5} - 10^{-3,5}\right)^2} \approx 5,69$ (Ben).
+                    </div>
+                </div>
+            </div>
+
+            <!-- Submit Button & Score Display -->
+            <div class="mt-8 text-center border-t pt-6">
+                <button id="submitBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg text-xl shadow transition duration-300">Kết Thúc và Nộp Bài</button>
+                
+                <div id="resultBox" class="hidden mt-6 p-6 rounded-lg text-left shadow-md">
+                    <h2 class="text-3xl font-bold text-center mb-4" id="totalScore">Điểm của bạn: 0 / 10</h2>
+                    <p class="text-center text-gray-600 mb-6">Đã hiển thị lời giải chi tiết bên dưới mỗi câu hỏi.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        const answers_p1 = {
+            'p1_q1': 'D', 'p1_q2': 'C', 'p1_q3': 'B', 'p1_q4': 'C',
+            'p1_q5': 'A', 'p1_q6': 'D', 'p1_q7': 'A', 'p1_q8': 'A',
+            'p1_q9': 'D', 'p1_q10': 'B', 'p1_q11': 'D', 'p1_q12': 'D'
+        };
+
+        const answers_p2 = {
+            // T = True (Đúng), F = False (Sai)
+            'p2_q1': { 'a': 'F', 'b': 'T', 'c': 'T', 'd': 'T' },
+            'p2_q2': { 'a': 'T', 'b': 'T', 'c': 'F', 'd': 'T' },
+            'p2_q3': { 'a': 'T', 'b': 'F', 'c': 'F', 'd': 'F' },
+            'p2_q4': { 'a': 'T', 'b': 'T', 'c': 'F', 'd': 'F' }
+        };
+
+        const answers_p3 = {
+            'p3_q1': ['7'],
+            'p3_q2': ['284'],
+            'p3_q3': ['13'],
+            'p3_q4': ['4.45', '4,45'],
+            'p3_q5': ['97'],
+            'p3_q6': ['5.69', '5,69']
+        };
+
+        document.getElementById('submitBtn').addEventListener('click', function() {
+            if(confirm("Bạn có chắc chắn muốn nộp bài?")) {
+                calculateScore();
+                this.style.display = 'none';
+            }
+        });
+
+        function calculateScore() {
+            let totalScore = 0;
+
+            // Chấm Phần 1 (0.25đ / câu đúng)
+            for (let q in answers_p1) {
+                let box = document.getElementById(q + '_box');
+                let selected = document.querySelector(`input[name="${q}"]:checked`);
+                if (selected && selected.value === answers_p1[q]) {
+                    totalScore += 0.25;
+                    box.classList.add('correct-bg');
+                } else {
+                    box.classList.add('wrong-bg');
+                }
+            }
+
+            // Chấm Phần 2 (Tối đa 1.0đ/câu theo luật sai số ý nhỏ)
+            for (let q in answers_p2) {
+                let box = document.getElementById(q + '_box');
+                let correctCount = 0;
+                let answered = false;
+
+                for (let sub in answers_p2[q]) {
+                    let name = `${q}_${sub}`;
+                    let selected = document.querySelector(`input[name="${name}"]:checked`);
+                    if (selected) {
+                        answered = true;
+                        if (selected.value === answers_p2[q][sub]) {
+                            correctCount++;
+                        }
+                    }
+                }
+
+                // Luật tính điểm:
+                // Đúng 4 ý: 1.0 điểm
+                // Đúng 3 ý (sai 1): 0.5 điểm
+                // Đúng 2 ý (sai 2): 0.25 điểm
+                // Đúng 1 ý (sai 3): 0.1 điểm
+                if (correctCount === 4) {
+                    totalScore += 1.0;
+                    box.classList.add('correct-bg');
+                } else {
+                    if (correctCount === 3) totalScore += 0.5;
+                    else if (correctCount === 2) totalScore += 0.25;
+                    else if (correctCount === 1) totalScore += 0.1;
+                    
+                    if (answered) {
+                        box.classList.add('wrong-bg');
+                    }
+                }
+            }
+
+            // Chấm Phần 3 (0.5đ / câu)
+            for (let q in answers_p3) {
+                let box = document.getElementById(q + '_box');
+                let input = document.querySelector(`input[name="${q}"]`);
+                let val = input.value.trim().replace(/\s+/g, ''); // Loại bỏ khoảng trắng thừa
+                
+                let isCorrect = answers_p3[q].includes(val);
+                if (isCorrect) {
+                    totalScore += 0.5;
+                    box.classList.add('correct-bg');
+                } else {
+                    box.classList.add('wrong-bg');
+                }
+            }
+
+            // Hiển thị kết quả & Lời giải
+            let resultBox = document.getElementById('resultBox');
+            resultBox.classList.remove('hidden');
+            
+            // Xử lý làm tròn để tránh sai số dấu phẩy động của JavaScript
+            totalScore = Math.round(totalScore * 100) / 100;
+            
+            let colorClass = totalScore >= 5 ? 'text-green-600' : 'text-red-600';
+            document.getElementById('totalScore').innerHTML = `Điểm của bạn: <span class="${colorClass}">${totalScore} / 10</span>`;
+            
+            if (totalScore >= 8) resultBox.classList.add('bg-green-100');
+            else if (totalScore >= 5) resultBox.classList.add('bg-blue-100');
+            else resultBox.classList.add('bg-red-100');
+
+            // Khóa tất cả các lựa chọn sau khi làm xong
+            let allInputs = document.querySelectorAll('input');
+            allInputs.forEach(input => input.disabled = true);
+
+            // Hiện giải thích chi tiết dưới mỗi câu
+            let explanations = document.querySelectorAll('.explanation');
+            explanations.forEach(exp => exp.style.display = 'block');
+
+            // Gọi MathJax kết xuất lại các công thức mới được hiển thị
+            if (window.MathJax && window.MathJax.typesetPromise) {
+                MathJax.typesetPromise().then(() => {
+                    console.log('MathJax dynamic render completed.');
+                });
+            }
+
+            // Cuộn mượt màn hình lên vị trí hiển thị điểm số
+            window.scrollTo({ top: resultBox.offsetTop - 50, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
